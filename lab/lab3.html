@@ -3,16 +3,32 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>5주차 실습 3</title>
+  <title>5주차 실습 3 모범답안</title>
 </head>
 <body>
   <!--
-  실습 3 · 심화
-
-  문제: 설문 폼을 만드세요. 만족도를 radio 3개(fieldset+legend로 묶기), 관심 분야를 checkbox 2개 이상, 의견을 textarea로 받고, 제출이 아닌 [초기화] 버튼도 함께 두세요.
-  힌트: radio는 name을 같게, checkbox는 여러 개 선택되므로 name이 달라도 됩니다. 제출용이 아닌 버튼에는 type="button"(또는 type="reset")을 주세요.
-  꼭 들어가야 하는 것: <fieldset>  <legend>  type="radio"  name="sat"  type="checkbox"  <textarea  type="reset"|type="button"
+  실습 3 모범답안 — 스스로 해 본 뒤에 보세요
   -->
-  <!-- 여기에 HTML을 작성하세요 -->
+  <form>
+    <fieldset>
+      <legend>수업 만족도</legend>
+      <label><input type="radio" name="sat" value="5"> 만족</label>
+      <label><input type="radio" name="sat" value="3"> 보통</label>
+      <label><input type="radio" name="sat" value="1"> 불만족</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>관심 분야 (복수 선택)</legend>
+      <label><input type="checkbox" name="front"> 프론트엔드</label>
+      <label><input type="checkbox" name="back"> 백엔드</label>
+      <label><input type="checkbox" name="design"> 디자인</label>
+    </fieldset>
+
+    <label for="op">의견</label>
+    <textarea id="op" rows="4" placeholder="자유롭게 적어 주세요"></textarea>
+
+    <button type="submit">제출</button>
+    <button type="reset">초기화</button>
+  </form>
 </body>
 </html>
